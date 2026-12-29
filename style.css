@@ -1,0 +1,20 @@
+body {
+background-color: #fff5f2;
+color: #66504b;
+text-align: center;
+font-family: sans-serif;
+padding: 40px;
+}
+
+h1 {
+color: #d88791;
+}
+
+button {
+background-color: #d88791;
+color: white;
+border: none;
+padding: 12px 24px;
+border-radius: 20px;
+cursor: pointer;
+}
